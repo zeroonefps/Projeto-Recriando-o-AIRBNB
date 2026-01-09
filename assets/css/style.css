@@ -1,0 +1,567 @@
+@font-face {
+    font-family: 'airbnb--black';
+    src: url('../fonts/AirbnbCerealBlack.ttf');
+}
+@font-face {
+    font-family: 'airbnb--light';
+    src: url('../fonts/AirbnbCerealLight.ttf');
+}
+@font-face {
+    font-family: 'airbnb--bold';
+    src: url('../fonts/AirbnbCerealBold.ttf');
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.topo {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    height: 57px;
+    background-color: #222222;
+}
+
+.topo--texto{
+    color: #b3b3b3;
+    cursor: pointer;
+    text-decoration: underline;
+    font-family: 'airbnb--light';
+    font-size: 14px;
+}
+
+.topo--texto:hover{
+    color: #898989;
+}
+
+.fundo {
+    height: 775px;
+    background-image: url('../images/fundo.avif');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: bottom;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    height: 80px;
+}
+
+.menu--flex {
+    flex: 1;
+}
+
+.menus{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.item--menu{
+    font-family:'airbnb--light';
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.logo {
+    margin-left:80px;
+}
+
+.last--menu--item {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu--button {
+    background-color: transparent;
+    color: #222222;
+    font-family: 'airbnb--light';
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 15px;
+    border: 0;
+    border-radius: 25px;
+}
+
+.menu--button:hover {
+    background-color: #f7f7f7;
+    cursor: pointer;
+}
+
+.menu--icon {
+    background-color: transparent;
+    color: #222222;
+    border: 0;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 50%;
+    
+}
+
+.menu--icon:hover {
+    background-color: #f7f7f7;
+    cursor: pointer;
+}
+
+.icon--globe {
+    font-size:20px;
+}
+
+.button--icons {
+    background-color: white;
+    color: gray;
+    font-size: 14px;
+    font-weight: 600;
+    border: 0;
+    border-radius: 25px;
+    cursor: pointer;
+    padding: 4px 5px;
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+}
+
+.icon--button {
+    font-size: 33px;
+}
+
+.icon--button--menu {
+    font-size: 18px;
+    margin-right: 10px;
+    margin-left: 5px;
+}
+
+.buscas {
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.div--buscar {
+    height: 100%;
+    background-color: white;
+    border: 0;
+    border-radius:45px;
+    width: 63%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.item--buscar {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.item--buscar--1 {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.item--buscar--4 {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+.buscar--1 {
+    display: flex;
+    flex-direction: column;
+    margin-left: 30px;
+    flex: 1;
+}
+
+.primeiro--item {
+    font-size: 12px;
+    font-family: 'airbnb--light';
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.segundo--item {
+    color: gray;
+    font-family: 'airbnb--light';
+    font-size: 14px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.separator {
+    position: absolute;
+    height: 35px;
+    width: 1px;
+    background-color: rgb(161, 161, 161);
+    margin-left:250px;
+}
+
+.itens--4 {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.separator--2 {
+    position: absolute;
+    height: 35px;
+    width: 1px;
+    background-color: rgb(161, 161, 161);
+    margin-left:125px;
+}
+.separator--3 {
+    position: absolute;
+    height: 35px;
+    width: 1px;
+    background-color: rgb(161, 161, 161);
+    margin-left:160px;
+}
+
+.button--buscar {
+    background-color: #ff385c;
+    border: 0;
+    outline: 0;
+    border-radius: 50%;
+    padding: 10px;
+    width: 50px;
+    height: 50px;
+    color: white;
+    margin-right: 8px;
+    cursor: pointer;
+}
+.button--buscar:hover {
+    background-color: #e41d5d;
+}
+
+.botao--buscar {
+    flex: 1;
+}
+
+.buscar--2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+}
+
+.natureza {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
+}
+
+.o--melhor {
+    font-size:58px;
+    font-family: 'airbnb--bold';
+    color: #222222;
+}
+.o--melhor--2 {
+    font-size:58px;
+    font-family: 'airbnb--bold';
+    color: #222222;
+    margin-top:-20px;
+}
+
+.sugestoes {
+    font-size: 20px;
+    font-family: 'airbnb--light';
+    margin-top: 3px;
+}
+
+.inspire {
+    padding: 8px 10px;
+    border: 0;
+    border-radius: 10px;
+    background-color: #222222;
+    color: white;
+    font-family: 'airbnb--bold';
+    width: 95px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.explore {
+    margin-left: 80px;
+    font-family: 'airbnb--bold';
+    font-size: 30px;
+    font-weight: 900;
+    color: #222222;
+}
+
+.locais {
+    height: 80px;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+}
+.locais--2 {
+    height: 80px;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-top:-20px ;
+}
+
+.local--item {
+    flex: 1;
+    display: flex;
+    cursor: pointer;
+}
+
+.imagem--local{
+    flex: 1;
+}
+
+.textos--local {
+    flex: 4;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.textos--local b {
+    font-family: 'airbnb--bold';
+    color: #222222;
+    font-size: 16px;
+}
+
+.textos--local p {
+    font-family: 'airbnb--light';
+    color: #222222;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+.img--local {
+    border-radius: 10px;
+    width: 100%;
+    width: 65px;
+    max-width: 65px;
+}
+
+.lugares {
+    height: 310px;
+    padding: 10px 80px;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    margin-top: 15px;
+}
+
+.lugar--item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+
+}
+
+.lugar--item img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 15px;
+}
+
+.lugar--item p {
+    font-family: 'airbnb--bold';
+    color: #222222;
+    font-size: 18px;
+    margin-top: 7px;
+}
+
+.hospedar {
+    padding: 10px 80px;
+}
+
+.imagem--hospedar {
+    background-image: url('../images/become-a-host.jpg');
+    background-size: cover;
+    height: 600px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.imagem--hospedar b {
+    color: white;
+    margin-left: 80px;
+    font-family: 'airbnb--light';
+    font-weight: 500;
+    font-size: 17px;
+}
+
+.p--1 {
+    font-size: 45px;
+    color: white;
+    margin-left: 80px;
+    font-family: 'airbnb--bold';
+}
+
+.p--2 {
+    font-size: 45px;
+    color: white;
+    margin-left: 80px;
+    font-family: 'airbnb--bold';
+    margin-top: -50px;
+}
+
+.b {
+    margin-top: -40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.saiba {
+    width: 125px;
+    margin-left: 80px;
+    color: #222222;
+    border-radius: 15px;
+    border: 0;
+    padding: 14px 20px;
+    background-color: white;
+    cursor: pointer;
+    font-family: 'airbnb--bold';
+    font-size: 16px;
+    font-weight: 900;
+    font-size: 15px;
+}
+
+.atividades {
+    font-size: 23px;
+    font-family: 'airbnb--light';
+    color: #222222;
+    font-weight: 600;
+    margin-left: 80px;
+    margin-top: 5px;
+}
+
+.todo--atividades {
+    padding: 10px 80px;
+    height: 450px;
+    display: flex;
+    justify-content: center;
+}
+
+.atividade--item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    
+}
+
+.atividade--item img {
+    width: 100%;
+    max-width: 380px;
+    height: 380px;
+    border-radius: 10px;
+}
+
+.atividade--item b {
+    font-family: 'airbnb--bold';
+    color: #222222;
+    font-size: 18px;
+    margin-top: 5px;
+}
+
+.atividade--item p {
+    font-family: 'airbnb--light';
+    color: grey;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 2px;
+}
+
+.footer {
+    height: 430px;
+    background-color: #f7f7f7;
+    border-top: 1px solid rgb(206, 206, 206);
+    padding: 45px 80px;
+}
+.menus--footer {
+    display: flex;
+    flex-direction: row;
+}
+
+.item--footer {
+    flex: 1;
+}
+
+.item--footer b {
+    font-family: 'airbnb--bold';
+    color: #3e2222;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.item--footer p {
+    font-family: 'airbnb--light';
+    color: gray;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.item--footer p:hover {
+    text-decoration: underline;
+}
+
+.footer--end {
+    border-top: 1px solid rgb(196, 196,196);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.footer--1 {
+    flex: 2;
+}
+
+.footer--1 p {
+    font-family: 'airbnb--light';
+    color: rgb(105, 105, 105);
+}
+
+.footer--2 {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    font-family:'airbnb--light';
+    color: rgb(68, 68, 68);
+    font-size: 14px;
+}
+
+.footer--2 b {
+    font-weight: normal;
+    color: rgb(168, 168, 168);
+    margin-left: 30px;
+}
+
+.footer--2 P {
+    font-weight: 600;
+    color: rgb(68, 68, 68);
+    margin-left: 25px;
+    text-decoration: underline;
+}
+
+.pt-br{
+    margin-left: 5px !important;
+
+}
+
+.icon--globe--footer {
+    font-size: 20px;
+    margin-right: 10px;
+}
